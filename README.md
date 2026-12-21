@@ -6,7 +6,7 @@
 
 *Building production AI systems at scale — pipelines, agents, and observability that ship.*
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-prakashportfolio--sand.vercel.app-6d28d9?style=flat-square&logo=vercel&logoColor=white)](https://prakashportfolio-sand.vercel.app)
+[![Portfolio](https://img.shields.io/badge/Portfolio-prakashportfolio--sand.vercel.app-6d28d9?style=flat-square&logo=vercel&logoColor=white)](https://prakashtomar.vercel.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-lonewolf235-0077b5?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/lonewolf235)
 [![Twitter](https://img.shields.io/badge/Twitter-@_me_Prakash-1da1f2?style=flat-square&logo=twitter&logoColor=white)](https://twitter.com/_me_Prakash)
 [![Email](https://img.shields.io/badge/Email-prakashvstomar@gmail.com-ea4335?style=flat-square&logo=gmail&logoColor=white)](mailto:prakashvstomar@gmail.com)
